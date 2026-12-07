@@ -6,4 +6,4 @@
 <!-- REPOS:END -->
 </p>
 
-<p><sub>Profile layout &amp; Thanks to <a href="https://github.com/kohltastrophe/kohltastrophe">kohltastrophe</a> for the cool svg 😎</sub></p>
+<p><sub>Thanks to <a href="https://github.com/kohltastrophe/kohltastrophe">kohltastrophe</a> for the cool svg 😎</sub></p>
