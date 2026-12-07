@@ -7,7 +7,6 @@ export const HERO_PALETTE = Object.freeze({
 		chipBg: "#dee4f2", chipText: "#343c50", chipDot: "#2563eb",
 		title: "#11141c", body: "#4c556b",
 		creatorBg: "#e3ecff", creatorFg: "#173c8a",
-		discordBg: "#e8eaff", discordFg: "#2b3185",
 		githubBg: "#ddf4ee", githubFg: "#0e4d41",
 	}),
 	dark: Object.freeze({
@@ -15,7 +14,6 @@ export const HERO_PALETTE = Object.freeze({
 		chipBg: "#242c3f", chipText: "#c5cde0", chipDot: "#60a5fa",
 		title: "#f2f5fc", body: "#9aa5be",
 		creatorBg: "#1a2847", creatorFg: "#b7d0ff",
-		discordBg: "#20244a", discordFg: "#c6cbff",
 		githubBg: "#122d2d", githubFg: "#9ce8d6",
 	}),
 });

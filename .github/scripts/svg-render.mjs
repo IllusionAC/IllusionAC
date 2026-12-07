@@ -236,9 +236,7 @@ ${bioMarkup}
 		const buttons = [
 			["creator", P.HERO_BTN_SLOTS[0], c.creatorBg, "Roblox Creator Store", 80,
 				`        <path fill="${c.creatorFg}" transform="translate(-8.5, -8.5) scale(1.1)" d="${P.CREATOR_STORE_ICON_PATH}" />`],
-			["discord", P.HERO_BTN_SLOTS[1], c.discordBg, "Discord", 120,
-				`        <path fill="${c.discordFg}" transform="translate(-10.0, -10.0) scale(0.8333)" d="${P.DISCORD_ICON_PATH}" />`],
-			["github", P.HERO_BTN_SLOTS[2], c.githubBg, "GitHub", 160,
+			["github", P.HERO_BTN_SLOTS[1], c.githubBg, "GitHub", 120,
 				`        <path fill="${c.githubFg}" transform="translate(-10.0, -10.0) scale(0.8333)" d="${P.GITHUB_ICON_PATH}" />`],
 		];
 		for (const [key, slotW, bg, label, delayMs, iconMarkup] of buttons) {
