@@ -1,0 +1,32 @@
+{
+  "repos": {
+    "IllusionAC/Illusion-InputActionSystem": {
+      "logo": "IIASLogo.png",
+      "description": "Unified input and keybind library for Roblox's InputActionSystem with Gamepad and Mobile support."
+    },
+    "IllusionAC/IllusionSignal": {
+      "description": "Fast, lightweight linked-list custom event dispatcher in native Luau."
+    },
+    "IllusionAC/Illusion-ScaleManager": {
+      "description": "Predictable viewport-width UI text scaling without TextScaled."
+    },
+    "IllusionAC/IllusionDSS": {
+      "description": "Schema-agnostic Roblox DataStore wrapper with retry backoff."
+    },
+    "IllusionAC/Illusion-LiteralCount": {
+      "description": "Converts numeric strings to English word literals without precision loss."
+    },
+    "IllusionAC/Illusion-CountdownSystem": {
+      "description": "Clean server-authoritative countdown system with client sync."
+    },
+    "IllusionAC/Illusion-HealthScript": {
+      "description": "Centralized server character health regeneration replacing Roblox's default script."
+    },
+    "IllusionAC/Illusion-OOPWay": {
+      "description": "Idiomatic pattern for strict-typed OOP in Luau without metatable overhead."
+    },
+    "IllusionAC/Illusion-ScriptFlowDiscovery": {
+      "description": false
+    }
+  }
+}
