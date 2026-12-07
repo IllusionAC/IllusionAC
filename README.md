@@ -6,4 +6,4 @@
 <!-- REPOS:END -->
 </p>
 
-<p align="center"><sub>Profile layout &amp; SVG generator adapted from <a href="https://github.com/kohltastrophe/kohltastrophe">kohltastrophe</a> (MIT)</sub></p>
+<p><sub>Profile layout &amp; Thanks to <a href="https://github.com/kohltastrophe/kohltastrophe">kohltastrophe</a> for the cool svg 😎</sub></p>
