@@ -1,0 +1,150 @@
+{
+  "login": "IllusionAC",
+  "limit": 8,
+  "repositories": [
+    {
+      "name": "Illusion-InputActionSystem",
+      "nameWithOwner": "IllusionAC/Illusion-InputActionSystem",
+      "description": "Repository for a Roblox IAS Library",
+      "url": "https://github.com/IllusionAC/Illusion-InputActionSystem",
+      "stargazerCount": 8,
+      "forkCount": 1,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": true
+    },
+    {
+      "name": "Illusion-ScriptFlowDiscovery",
+      "nameWithOwner": "IllusionAC/Illusion-ScriptFlowDiscovery",
+      "description": null,
+      "url": "https://github.com/IllusionAC/Illusion-ScriptFlowDiscovery",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "master"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "IllusionSignal",
+      "nameWithOwner": "IllusionAC/IllusionSignal",
+      "description": "This Repository is the home of a new Signal Module originally made for Illusion's InputActionSystem. It is fast, simple to use and reliable",
+      "url": "https://github.com/IllusionAC/IllusionSignal",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "Illusion-CountdownSystem",
+      "nameWithOwner": "IllusionAC/Illusion-CountdownSystem",
+      "description": "Simple Countdown system to place in ReplicatedStorage. Usage in README",
+      "url": "https://github.com/IllusionAC/Illusion-CountdownSystem",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "Illusion-HealthScript",
+      "nameWithOwner": "IllusionAC/Illusion-HealthScript",
+      "description": "Simple Server Script to replace the base health scripts from Player.Character by one single Script ",
+      "url": "https://github.com/IllusionAC/Illusion-HealthScript",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "Illusion-LiteralCount",
+      "nameWithOwner": "IllusionAC/Illusion-LiteralCount",
+      "description": "Converts numbers from value to literal.",
+      "url": "https://github.com/IllusionAC/Illusion-LiteralCount",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "Illusion-OOPWay",
+      "nameWithOwner": "IllusionAC/Illusion-OOPWay",
+      "description": "How I use OOP",
+      "url": "https://github.com/IllusionAC/Illusion-OOPWay",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    },
+    {
+      "name": "Illusion-ScaleManager",
+      "nameWithOwner": "IllusionAC/Illusion-ScaleManager",
+      "description": "A Simple, Better Alternative to TextScaled property for texts.",
+      "url": "https://github.com/IllusionAC/Illusion-ScaleManager",
+      "stargazerCount": 0,
+      "forkCount": 0,
+      "isArchived": false,
+      "isFork": false,
+      "primaryLanguage": {
+        "name": "Luau",
+        "color": "#00A2FF"
+      },
+      "defaultBranchRef": {
+        "name": "main"
+      },
+      "hasLogo": false
+    }
+  ]
+}
